@@ -16,7 +16,7 @@
 
 			body {
 				margin: 0;
-				padding: 10rem 2rem 4rem 4rem;
+				padding: clamp(4rem, 12vw, 10rem) clamp(1.25rem, 6vw, 4rem) 4rem;
 				background-color: #ffffff;
 				color: #171717;
 			}
@@ -25,10 +25,17 @@
 				max-width: 800px;
 			}
 
-			@media (max-width: 640px) {
-				body {
-					padding: 4rem 1.5rem;
-				}
+			h1 {
+				margin: 0 0 0.5rem;
+				font-size: clamp(2rem, 6vw, 3rem);
+				font-weight: 500;
+				letter-spacing: -0.04em;
+			}
+
+			.description {
+				margin: 0 0 2.5rem;
+				color: #666666;
+				font-size: 1.125rem;
 			}
 
 			.sr-only {
@@ -49,11 +56,11 @@
 				padding: 0;
 				display: flex;
 				flex-direction: column;
-				gap: 1.5rem;
+				gap: 1.25rem;
 			}
 
 			.links-list li {
-				font-size: 36px;
+				font-size: clamp(1.75rem, 5vw, 2.25rem);
 				font-weight: 400;
 				letter-spacing: 0.25px;
 			}
@@ -81,6 +88,10 @@
 				body {
 					background-color: #171717;
 					color: #cccccc;
+				}
+
+				.description {
+					color: #999999;
 				}
 
 				a:hover,
@@ -113,7 +124,8 @@
 
 	<body>
 		<main>
-			<h1 class="sr-only">Muhammad Talal Anwar</h1>
+			<h1>Muhammad Talal Anwar</h1>
+			<p class="description">Software Engineer</p>
 			<nav aria-label="Personal links">
 				<!-- TODO: Add CV/Resume (PDF) as the first link once available. -->
 				<!-- TODO: Add arXiv (and Google Scholar if applicable) alongside ORCID. -->
